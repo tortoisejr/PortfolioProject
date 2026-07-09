@@ -301,6 +301,8 @@ body {
 .footer .left .icon a {
   color: #fd6e0a;
   background-color: white;
+  border-radius: 50%;
+  box-shadow: 5px 5px 50px;
 }
 .footer .left .icon {
   font-size: x-large;
